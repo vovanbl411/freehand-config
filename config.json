@@ -1,0 +1,10 @@
+{
+  "provider": "openai-responses",
+  "api_base": "https://api.openai.com/v1",
+  "auth": "chatgpt",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "shell_environment_policy": {
+    "ignore_default_excludes": false
+  }
+}

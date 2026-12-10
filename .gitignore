@@ -1,0 +1,15 @@
+# Allow only the portable publication files; never put runtime data here.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/README.ru.md
+!/config.json
+!/AGENTS.md
+!/skills/
+/skills/*
+!/skills/automation-audit-ops/
+!/skills/code-review/
+/skills/*/*
+!/skills/automation-audit-ops/SKILL.md
+!/skills/code-review/SKILL.md

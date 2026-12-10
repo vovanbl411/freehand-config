@@ -54,4 +54,9 @@ Freehand загружает `AGENTS.md` из своего домашнего к�
 
 [Freehand](https://github.com/microsoft/FreeHand) поддерживается Microsoft и распространяется по [лицензии MIT](https://github.com/microsoft/FreeHand/blob/main/LICENSE). [Codex](https://github.com/openai/codex) — необязательная внешняя утилита OpenAI; её исполняемый файл сюда не входит.
 
-Для этой конфигурации предлагается MIT (см. существующий файл [LICENSE](LICENSE)). Перед публикацией необходимо подтвердить происхождение инструкций и навыков, право на их распространение и требования к указанию авторства.
+Эта конфигурация распространяется по [лицензии MIT](LICENSE).
+
+Включённые навыки адаптированы для Freehand из следующих проектов с лицензией MIT:
+
+- `code-review`: [skills](https://github.com/mattpocock/skills/tree/5863806dd4e15c63174bee4e7515a4256792ecfa), автор — Matt Pocock.
+- `automation-audit-ops`: [ECC](https://github.com/affaan-m/ECC/tree/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b), автор — Affaan Mustafa.

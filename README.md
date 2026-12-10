@@ -54,4 +54,9 @@ After sign-in, `freehand doctor` checks the local environment and credential set
 
 [Freehand](https://github.com/microsoft/FreeHand) is maintained by Microsoft and distributed under the [MIT License](https://github.com/microsoft/FreeHand/blob/main/LICENSE). [Codex](https://github.com/openai/codex) is an optional external tool by OpenAI; its executable is not included here.
 
-MIT is proposed for this configuration (see the existing [LICENSE](LICENSE)). Publication is pending confirmation of the instructions' and skills' provenance, redistribution rights, and any required attribution.
+This configuration is distributed under the [MIT License](LICENSE).
+
+The included skills were adapted for Freehand from these MIT-licensed projects:
+
+- `code-review`: Matt Pocock’s [skills](https://github.com/mattpocock/skills/tree/5863806dd4e15c63174bee4e7515a4256792ecfa).
+- `automation-audit-ops`: Affaan Mustafa’s [ECC](https://github.com/affaan-m/ECC/tree/d2ef2680594f9a17526a6e1a2e18b3d242c5d17b).
